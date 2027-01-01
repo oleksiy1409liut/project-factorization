@@ -1,0 +1,32 @@
+# Mandatory, defines the block as a multicrafter
+type: MultiCrafter
+
+# You can define any block variable below, as long as it is supported by the game.
+name: "Basic Ammo Assembler"
+description: "Forge ammo for war."
+size: 2
+itemCapacity: 10
+health: 225
+
+# The library specific variables
+jsonRecipes: [
+    {
+        name: crush-cuprite
+        localizedName: "Empty Shell"
+        input: {
+            items: ["copper/1", "lead/1"]
+            power: 0.15
+        }
+        output: {
+            items: ["empty-shell/1"]
+        }
+        craftTime: 90  # = 10 seconds
+
+        # This recipe will be locked until the player unlock this research
+        unlocked: false
+    }
+]
+
+# Back to the default game variables
+requirements: ["cuprite-chunk/25", "lead-chunk/15"]
+category: "crafting"

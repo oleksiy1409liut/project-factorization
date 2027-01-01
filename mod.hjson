@@ -1,11 +1,11 @@
-name: "projectc"
+name: "projfact"
 description: 
 ''' 
-currently mod for testing multicrafter lib but may be expandede into something bigger
+Unfinished.
 '''
 author: "Auvathia team's creator"
-minGameVersion: 146
-version: "idk"
-displayName: "multicrafter test"
-subtitle: "idk what to say here"
-dependencies: ["multicrafter, pollution"]
+minGameVersion: 160
+version: "1.0"
+displayName: "Project Factorization"
+subtitle: "verity"
+dependencies: ["multicrafter, library-of-oleksia"]

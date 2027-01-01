@@ -11,7 +11,7 @@ health: 200
 # The library specific variables
 jsonRecipes: [
     {
-        name: concrete-brick
+        name: crush-cuprite
         localizedName: "Crush Cuprite"
         input: {
             items: ["cuprite-chunk/2"]

@@ -8,15 +8,25 @@
     parents: ["introduction"]
     icon: status-fast
     cost: ["copper/10"]
-    time: 15
+    time: 20
   }
   {
     name: introduction
     title: Introduction
     description: Welcome to project factorization, to progress, research this and build a crusher.
-    unlocks: ["crusher", "item:cuprite-chunk", "item:copper"]
+    unlocks: ["crusher", "item:cuprite-chunk", "item:copper", "laboratory-1", "item:galena-chunk", "item:lead"]
     icon: core-shard
     cost: ["cuprite-chunk/5"]
-    time: 5
+    time: 10
+  }
+// military
+  {
+    name: military-1
+    title: Military 1
+    description: Here the military tree of project factorization is placed, this unlocks the basic ammo assembler and empty shells.
+    unlocks: ["basic-ammo-assembler", "recipe:empty-shell", "item:empty-shell"]
+    icon: empty-shell
+    cost: ["copper/10", "lead/10"]
+    time: 20
   }
 ]

@@ -23,7 +23,6 @@ ammoTypes: {
     shrinkY: 0
     speed: 4.75
     lifetime: 30
-    ammoMultiplier: 0.5
     width: 3
     height: 6
     damage: 10

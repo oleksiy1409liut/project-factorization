@@ -7,6 +7,7 @@
     unlocks: ["router", "conveyor", "junction"]
     parents: ["introduction"]
     icon: status-fast
+    cost: ["copper/10"]
     time: 15
   }
   {

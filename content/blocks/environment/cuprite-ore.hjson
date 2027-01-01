@@ -1,0 +1,7 @@
+type: OreBlock
+name: Cuprite
+itemDrop: cuprite-chunk
+variants: 1
+attributes: {
+  cuprum: 1
+}

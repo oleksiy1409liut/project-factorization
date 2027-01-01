@@ -11,7 +11,7 @@ health: 225
 # The library specific variables
 jsonRecipes: [
     {
-        name: crush-cuprite
+        name: empty-shell
         localizedName: "Empty Shell"
         input: {
             items: ["copper/1", "lead/1"]
@@ -28,5 +28,5 @@ jsonRecipes: [
 ]
 
 # Back to the default game variables
-requirements: ["cuprite-chunk/25", "lead-chunk/15"]
+requirements: ["cuprite-chunk/25", "galena-chunk/15"]
 category: "crafting"

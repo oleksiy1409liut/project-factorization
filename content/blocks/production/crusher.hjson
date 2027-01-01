@@ -7,6 +7,7 @@ description: "Crush."
 size: 2
 itemCapacity: 15
 health: 200
+autoSelectRecipe: true
 
 # The library specific variables
 jsonRecipes: [

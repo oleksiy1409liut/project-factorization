@@ -1,0 +1,13 @@
+{
+type: material
+name: Bauxite Chunk
+description: ok
+cost: 1.0
+color: b28768
+research: galena-chunk
+explosiveness: 0
+flammability: 0
+radioactivity: 0
+charge: 0
+hardness: 0
+}

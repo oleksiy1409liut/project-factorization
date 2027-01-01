@@ -35,7 +35,7 @@
     title: Military 1
     description: Here the military tree of project factorization is placed, this unlocks the basic ammo assembler and empty shells.
     unlocks: ["basic-ammo-assembler", "recipe:empty-shell", "item:empty-shell", "defence-rifle"]
-    icon: empty-shell
+    icon: basic-ammo-assembler
     parents: ["introduction"]
     cost: ["copper/10", "lead/10"]
     time: 20

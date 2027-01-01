@@ -8,6 +8,7 @@ size: 2
 itemCapacity: 15
 health: 200
 autoSelectRecipe: true
+squareSprite: false
 
 # The library specific variables
 jsonRecipes: [

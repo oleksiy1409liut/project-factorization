@@ -12,17 +12,15 @@ health: 200
 jsonRecipes: [
     {
         name: concrete-brick
+        localizedName: "Crush Cuprite"
         input: {
-            items: ["copper/2"]
-            liquids: ["projectc-purified-water/0.2"]
-            power: 1.5
+            items: ["cuprite-chunk/2"]
+            power: 0.1
         }
         output: {
-            items: ["plastanium/1"]
-            liquids: ["slag/0.5"]
-            heat: 1
+            items: ["copper/1"]
         }
-        craftTime: 160  # = 10 seconds
+        craftTime: 60  # = 10 seconds
 
         # This recipe will be locked until the player unlock this research
         unlocked: true
@@ -30,5 +28,5 @@ jsonRecipes: [
 ]
 
 # Back to the default game variables
-requirements: ["copper/35", "lead/10", "graphite/5", "nickel/5", "aluminium/5"]
+requirements: ["cuprite-chunk/10"]
 category: "crafting"

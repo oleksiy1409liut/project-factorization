@@ -11,5 +11,5 @@
   alwaysUnlocked: true
   itemCapacity: 15
   tier: 1
-  trees: ["bundles"]
+  trees: ["bundles", "items"]
 }

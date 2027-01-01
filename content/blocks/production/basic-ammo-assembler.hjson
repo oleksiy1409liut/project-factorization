@@ -25,6 +25,20 @@ jsonRecipes: [
         # This recipe will be locked until the player unlock this research
         unlocked: false
     }
+    {
+        name: coal-shell
+        input: {
+            items: ["empty-shell/1", "coal/1]
+            power: 0.1
+        }
+        output: {
+            items: ["coal-ammo/1"]
+        }
+        craftTime: 30  # = 10 seconds
+
+        # This recipe will be locked until the player unlock this research
+        unlocked: false
+    }
 ]
 
 # Back to the default game variables

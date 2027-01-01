@@ -1,5 +1,5 @@
 Events.on(ClientLoadEvent, e => {
-    const mine = Vars.content.planet("oleksiyresprites-zemla");
+    const mine = Vars.content.planet("projfact-zemla");
 
     const allow = c => {
         // empty means "shown everywhere", so leave those alone

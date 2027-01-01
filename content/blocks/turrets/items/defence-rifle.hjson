@@ -29,6 +29,21 @@ ammoTypes: {
     backColor: 8d8f9b
     frontColor: afb1bf
     }
+  coal-ammo: {
+    type: BasicBulletType
+    absorbable: true
+    shrinkX: 0
+    shrinkY: 0
+    speed: 4.5
+    lifetime: 45
+    width: 4
+    height: 6
+    damage: 13
+    backColor: 8d8f9b
+    frontColor: afb1bf
+    status: burning
+    statusDuration: 30
+    }
   }
 
 requirements: [

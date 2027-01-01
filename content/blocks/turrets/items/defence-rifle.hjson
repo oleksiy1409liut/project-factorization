@@ -1,0 +1,40 @@
+type: ItemTurret
+name: Defence Rifle
+description: A very weak turret that fires empty shells or coal ones, requires energy to work.
+squareSprite: false
+outlineColor: 1b1b1b
+size: 2
+consumes: {
+  power: 0.5
+    }
+health: 350
+reload: 30
+range: 160
+maxAmmo: 20
+recoil: 0.6
+rotateSpeed: 3
+shootSound: shootDuo
+inaccuracy: 1
+ammoTypes: {
+  empty-shell: {
+    type: BasicBulletType
+    absorbable: true
+    shrinkX: 0
+    shrinkY: 0
+    speed: 4.75
+    lifetime: 30
+    ammoMultiplier: 0.5
+    width: 3
+    height: 6
+    damage: 10
+    backColor: 8d8f9b
+    frontColor: afb1bf
+    }
+  }
+
+requirements: [
+  cuprite-chunk/20
+  lead/10
+]
+category: turret
+research: core-shard

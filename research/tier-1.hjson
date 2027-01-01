@@ -6,9 +6,19 @@
     description: Unlocks conveyors and other logistic blocks.
     unlocks: ["router", "conveyor", "junction"]
     parents: ["introduction"]
-    icon: status-fast
+    icon: router
     cost: ["copper/10"]
     time: 20
+  }
+  {
+    name: mechanical-mining
+    title: Mechanical Mining
+    description: Automate the drilling of ore with this juicy machine.
+    unlocks: ["mechanical-drill"]
+    parents: ["introduction"]
+    icon: mechanical-drill
+    cost: ["copper/15"]
+    time: 15
   }
   {
     name: introduction
@@ -24,10 +34,20 @@
     name: military-1
     title: Military 1
     description: Here the military tree of project factorization is placed, this unlocks the basic ammo assembler and empty shells.
-    unlocks: ["basic-ammo-assembler", "recipe:empty-shell", "item:empty-shell"]
+    unlocks: ["basic-ammo-assembler", "recipe:empty-shell", "item:empty-shell", "defence-rifle"]
     icon: empty-shell
     parents: ["introduction"]
     cost: ["copper/10", "lead/10"]
+    time: 20
+  }
+  {
+    name: copper-defence
+    title: Copper Defence
+    description: Shield your factory.
+    unlocks: ["copper-wall", "copper-wall-large"]
+    icon: copper-wall
+    parents: ["military-1"]
+    cost: ["copper/20"]
     time: 20
   }
 ]

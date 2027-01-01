@@ -26,7 +26,7 @@ jsonRecipes: [
         unlocked: true
     }
     {
-        name: crush-cuprite
+        name: crush-galena
         localizedName: "Crush Galena"
         input: {
             items: ["galena-chunk/2"]

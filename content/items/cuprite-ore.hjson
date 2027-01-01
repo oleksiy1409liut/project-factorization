@@ -3,7 +3,7 @@ type: material
 name: Cuprite Ore
 description: ok
 cost: 3.0
-color: ffffff
+color: c8a58f
 research: core-shard
 explosiveness: 0
 flammability: 0

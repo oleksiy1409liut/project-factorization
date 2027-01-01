@@ -8,7 +8,7 @@ hasLiquids: true
 powerProduction: 2.5
 itemDuration: 60
 breakable: false
-buildVisibility: InEditor
+buildVisibility: SandboxOnly
 
 consumes: {}
 category: power

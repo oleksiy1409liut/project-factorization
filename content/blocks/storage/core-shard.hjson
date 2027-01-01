@@ -1,0 +1,6 @@
+research: {
+  planet: zemla
+  root: true
+  name: Zemla
+  requiresUnlock: false
+}

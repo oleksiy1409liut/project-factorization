@@ -1,0 +1,13 @@
+{
+type: material
+name: Galena Chunk
+description: ok
+cost: 1.0
+color: 7c4b80
+research: core-shard
+explosiveness: 0
+flammability: 0
+radioactivity: 0
+charge: 0
+hardness: 0
+}

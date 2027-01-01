@@ -15,6 +15,7 @@
     description: Welcome to project factorization, to progress, research this and build a crusher.
     unlocks: ["crusher", "item:cuprite-ore", "item:copper"]
     icon: core-shard
+    cost: ["cuprite-chunk/5"]
     time: 5
   }
 ]

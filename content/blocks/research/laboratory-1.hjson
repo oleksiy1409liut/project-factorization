@@ -1,0 +1,15 @@
+{
+  type: ResearchLab
+  name: Laboratory 1
+  description: A laboratory made from the rock it stands on, slow at research but doesnt consume electricity.
+  size: 2
+  requirements: ["cuprite-chunk/25"]
+  category: effect
+  speed: 1
+  itemRate: 10
+  useCore: false
+  alwaysUnlocked: true
+  itemCapacity: 15
+  tier: 1
+  trees: ["bundles"]
+}

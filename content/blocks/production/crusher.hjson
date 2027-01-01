@@ -25,6 +25,21 @@ jsonRecipes: [
         # This recipe will be locked until the player unlock this research
         unlocked: true
     }
+    {
+        name: crush-cuprite
+        localizedName: "Crush Galena"
+        input: {
+            items: ["galena-chunk/2"]
+            power: 0.1
+        }
+        output: {
+            items: ["lead/1"]
+        }
+        craftTime: 60  # = 10 seconds
+
+        # This recipe will be locked until the player unlock this research
+        unlocked: true
+    }
 ]
 
 # Back to the default game variables

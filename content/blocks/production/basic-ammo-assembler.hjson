@@ -28,7 +28,7 @@ jsonRecipes: [
     {
         name: coal-shell
         input: {
-            items: ["empty-shell/1", "coal/1]
+            items: ["empty-shell/1", "coal/1"]
             power: 0.1
         }
         output: {

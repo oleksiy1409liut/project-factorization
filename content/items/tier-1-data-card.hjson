@@ -1,0 +1,13 @@
+{
+type: material
+name: Tier 1 Data Card
+description: Used in research of more advanced tier 1 technology.
+cost: 2.0
+color: 84f491
+research: copper
+explosiveness: 0
+flammability: 0
+radioactivity: 0
+charge: 0
+hardness: 0
+}

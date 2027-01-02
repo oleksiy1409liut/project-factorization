@@ -42,6 +42,18 @@ jsonRecipes: [
     }
 ]
 
+drawer: [
+{
+type: DrawDefault
+}
+{
+type: DrawFade
+suffix: -glow //verserium thanks
+alpha: 6
+scale: 0
+}
+]
+
 # Back to the default game variables
 requirements: ["copper/15", "lead/10"]
 category: "crafting"

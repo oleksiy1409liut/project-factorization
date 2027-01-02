@@ -21,6 +21,26 @@
     time: 15
   }
   {
+    name: smelting-1
+    title: Smelting 1
+    description: Unlock the basic furnace to smelt new materials.
+    unlocks: ["basic-furnace"]
+    parents: ["mechanical-mining"]
+    icon: basic-furnace
+    cost: ["copper/80", "lead/40']
+    time: 40
+  }
+  {
+    name: bauxite-processing
+    title: Bauxite Processing
+    description: Once youve progressed past the first sector, you can now crush and smelt bauxite.
+    unlocks: ["recipe:smelt-bauxite", "recipe:crush-bauxite", "item:bauxite-chunk", "item:crushed-bauxite", "item:aluminium"]
+    parents: ["smelting-1"]
+    icon: aluminium
+    cost: ["copper/60", "lead/60"]
+    time: 60
+  }
+  {
     name: introduction
     title: Introduction
     description: Welcome to project factorization, to progress, research this and build a crusher.

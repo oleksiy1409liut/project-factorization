@@ -13,7 +13,7 @@ squareSprite: false
 # The library specific variables
 jsonRecipes: [
     {
-        name: smelt-sand
+        name: metaglass
         input: {
             items: ["sand/2"]
             power: 0.1
@@ -25,7 +25,7 @@ jsonRecipes: [
         unlocked: false
     }
     {
-        name: smelt-bauxite
+        name: aluminium
         input: {
             items: ["crushed-bauxite/1"]
             power: 0.15

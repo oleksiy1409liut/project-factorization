@@ -34,7 +34,7 @@
     name: bauxite-processing
     title: Bauxite Processing
     description: Once youve progressed past the first sector, you can now crush and smelt bauxite.
-    unlocks: ["recipe:smelt-bauxite", "recipe:crush-bauxite", "item:bauxite-chunk", "item:crushed-bauxite", "item:aluminium"]
+    unlocks: ["recipe:aluminium", "recipe:crushed-bauxite", "item:bauxite-chunk", "item:crushed-bauxite", "item:aluminium"]
     parents: ["smelting-1"]
     icon: aluminium
     cost: ["copper/60", "lead/60"]
@@ -44,7 +44,7 @@
     name: introduction
     title: Introduction
     description: Welcome to project factorization, to progress, research this and build a crusher.
-    unlocks: ["crusher", "item:cuprite-chunk" "laboratory-1", "item:galena-chunk", "item:lead", "recipe:crush-cuprite", "recipe:crush-galena", "item:copper"]
+    unlocks: ["crusher", "item:cuprite-chunk" "laboratory-1", "item:galena-chunk", "item:lead", "recipe:copper", "recipe:lead", "item:copper"]
     icon: core-shard
     cost: ["cuprite-chunk/5"]
     time: 10

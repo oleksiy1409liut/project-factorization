@@ -1,0 +1,47 @@
+# Mandatory, defines the block as a multicrafter
+type: MultiCrafter
+
+# You can define any block variable below, as long as it is supported by the game.
+name: "Basic Furnace"
+description: "Smelts sand into metaglass or certain crushed ore into normal material."
+size: 2
+itemCapacity: 15
+health: 250
+autoSelectRecipe: true
+squareSprite: false
+
+# The library specific variables
+jsonRecipes: [
+    {
+        name: smelt-sand
+        input: {
+            items: ["sand/2"]
+            power: 0.1
+        }
+        output: {
+            items: ["metaglass/1"]
+        }
+        craftTime: 120  # = 10 seconds
+
+        # This recipe will be locked until the player unlock this research
+        unlocked: true
+    }
+    {
+        name: smelt-bauxite
+        input: {
+            items: ["crushed-bauxite/1"]
+            power: 0.15
+        }
+        output: {
+            items: ["aluminium/1"]
+        }
+        craftTime: 120  # = 10 seconds
+
+        # This recipe will be locked until the player unlock this research
+        unlocked: true
+    }
+]
+
+# Back to the default game variables
+requirements: ["copper/15", "lead/10"]
+category: "crafting"

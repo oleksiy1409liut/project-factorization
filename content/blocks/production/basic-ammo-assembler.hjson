@@ -26,7 +26,7 @@ jsonRecipes: [
         unlocked: false
     }
     {
-        name: coal-shell
+        name: coal-ammo
         input: {
             items: ["empty-shell/1", "coal/1"]
             power: 0.1

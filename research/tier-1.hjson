@@ -44,7 +44,7 @@
     name: introduction
     title: Introduction
     description: Welcome to project factorization, to progress, research this and build a crusher.
-    unlocks: ["crusher", "item:cuprite-chunk" "laboratory-1", "item:galena-chunk", "item:lead", "recipe:copper", "recipe:lead", "item:copper"]
+    unlocks: ["crusher", "item:cuprite-chunk" "laboratory-1", "item:galena-chunk", "recipe:copper", "recipe:lead", "item:copper"]
     icon: core-shard
     cost: ["cuprite-chunk/5"]
     time: 10

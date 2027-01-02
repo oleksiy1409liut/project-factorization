@@ -1,0 +1,13 @@
+{
+type: material
+name: Aluminium
+description: Highly conductive and useful in electronics material.
+cost: 1.5
+color: 53ad9a
+research: crushed-bauxite
+explosiveness: 0
+flammability: 0
+radioactivity: 0
+charge: 0
+hardness: 0
+}

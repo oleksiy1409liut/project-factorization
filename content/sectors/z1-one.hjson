@@ -1,7 +1,7 @@
 localizedName: One
 description: You entered zemla, produce copper, lead and fend off the enemies while researching technology.
 captureWave: 5
-planet: 3-zemla
+planet: zemla
 sector: 0
 research: core-shard
 difficulty: 1

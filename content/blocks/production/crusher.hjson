@@ -13,7 +13,7 @@ squareSprite: false
 # The library specific variables
 jsonRecipes: [
     {
-        name: crush-cuprite
+        name: copper
         localizedName: "Crush Cuprite"
         input: {
             items: ["cuprite-chunk/2"]
@@ -28,7 +28,7 @@ jsonRecipes: [
         unlocked: true
     }
     {
-        name: crush-galena
+        name: lead
         localizedName: "Crush Galena"
         input: {
             items: ["galena-chunk/2"]
@@ -43,7 +43,7 @@ jsonRecipes: [
         unlocked: true
     }
     {
-        name: crush-bauxite
+        name: crushed-bauxite
         input: {
             items: ["bauxite-chunk/2"]
             power: 0.1
@@ -54,7 +54,7 @@ jsonRecipes: [
         craftTime: 60  # = 10 seconds
 
         # This recipe will be locked until the player unlock this research
-        unlocked: true
+        unlocked: false
     }
 ]
 

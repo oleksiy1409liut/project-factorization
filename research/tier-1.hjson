@@ -27,7 +27,7 @@
     unlocks: ["basic-furnace"]
     parents: ["mechanical-mining"]
     icon: basic-furnace
-    cost: ["copper/80", "lead/40']
+    cost: ["copper/80", "lead/40"]
     time: 40
   }
   {

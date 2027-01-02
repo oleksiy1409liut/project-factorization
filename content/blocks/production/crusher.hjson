@@ -14,7 +14,6 @@ squareSprite: false
 jsonRecipes: [
     {
         name: copper
-        localizedName: "Crush Cuprite"
         input: {
             items: ["cuprite-chunk/2"]
             power: 0.1
@@ -29,7 +28,6 @@ jsonRecipes: [
     }
     {
         name: lead
-        localizedName: "Crush Galena"
         input: {
             items: ["galena-chunk/2"]
             power: 0.1
